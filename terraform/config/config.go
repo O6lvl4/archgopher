@@ -14,12 +14,16 @@ import (
 	"github.com/hashicorp/hcl/v2"
 	"github.com/hashicorp/hcl/v2/hclparse"
 	"github.com/hashicorp/hcl/v2/hclsyntax"
+	"github.com/zclconf/go-cty/cty"
 )
 
 // Module is one directory of .tf files.
 type Module struct {
 	Dir       string
 	Variables map[string]hcl.Expression // default expressions; nil when no default
+	// NonNull names the variables declared nullable = false: a null passed to
+	// one takes the default, as when nothing is passed.
+	NonNull   map[string]bool
 	Locals    map[string]hcl.Expression
 	Resources []*ResourceBlock
 	Calls     []*ModuleCall
@@ -55,7 +59,7 @@ func parseModule(fsys fs.FS, dir string) (*Module, error) {
 		return nil, fmt.Errorf("no .tf files in %s", dir)
 	}
 	sort.Strings(files)
-	m := &Module{Dir: dir, Variables: map[string]hcl.Expression{}, Locals: map[string]hcl.Expression{}, Outputs: map[string]hcl.Expression{}}
+	m := &Module{Dir: dir, Variables: map[string]hcl.Expression{}, NonNull: map[string]bool{}, Locals: map[string]hcl.Expression{}, Outputs: map[string]hcl.Expression{}}
 	p := hclparse.NewParser()
 	for _, name := range files {
 		src, err := fs.ReadFile(fsys, name)
@@ -94,8 +98,14 @@ func (m *Module) addBlock(b *hclsyntax.Block) {
 }
 
 func (m *Module) addVariable(b *hclsyntax.Block) {
-	if len(b.Labels) == 1 {
-		m.Variables[b.Labels[0]] = attrExpr(b.Body, "default")
+	if len(b.Labels) != 1 {
+		return
+	}
+	m.Variables[b.Labels[0]] = attrExpr(b.Body, "default")
+	if e := attrExpr(b.Body, "nullable"); e != nil {
+		if v, diags := e.Value(nil); !diags.HasErrors() && v.IsKnown() && !v.IsNull() && v.Type() == cty.Bool && v.False() {
+			m.NonNull[b.Labels[0]] = true
+		}
 	}
 }
 

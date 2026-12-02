@@ -28,6 +28,12 @@ func rootVars(fsys fs.FS, m *config.Module, dir string, opt Options) (map[string
 	for name, raw := range opt.Vars {
 		vars[name] = cliValue(raw)
 	}
+	// A null set on a variable declared nullable = false takes the default.
+	for name, def := range defaultVars(m) {
+		if v, ok := vars[name]; ok && m.NonNull[name] && v.IsKnown() && v.IsNull() {
+			vars[name] = def
+		}
+	}
 	return vars, nil
 }
 

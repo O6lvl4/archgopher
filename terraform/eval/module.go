@@ -133,13 +133,17 @@ func callArgs(call *config.ModuleCall) map[string]hcl.Expression {
 }
 
 // childVars gives each variable of the called module the value passed in,
-// else its default, else unknown.
+// else its default, else unknown. A null passed to a variable declared
+// nullable = false takes the default too: Terraform reads it as not set.
 func (ev *evaluator) childVars(mod *config.Module, args map[string]hcl.Expression, in *instance) map[string]cty.Value {
 	vars := map[string]cty.Value{}
 	for name, def := range mod.Variables {
 		switch expr, ok := args[name]; {
 		case ok:
 			vars[name] = ev.eval(expr, in, nil)
+			if def != nil && mod.NonNull[name] && vars[name].IsKnown() && vars[name].IsNull() {
+				vars[name] = ev.eval(def, nil, nil)
+			}
 		case def != nil:
 			vars[name] = ev.eval(def, nil, nil)
 		default:
