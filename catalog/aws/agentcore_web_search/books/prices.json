@@ -30,9 +30,9 @@
         "checkedAt": "2026-09-24"
       },
       "ap-southeast-2": {
-        "value": null,
+        "value": 0.007,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       },
       "eu-central-1": {
         "value": null,
@@ -50,14 +50,14 @@
         "checkedAt": "2026-09-24"
       },
       "us-east-2": {
-        "value": null,
+        "value": 0.007,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       },
       "us-west-2": {
-        "value": null,
+        "value": 0.007,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   }

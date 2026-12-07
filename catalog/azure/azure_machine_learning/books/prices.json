@@ -16781,9 +16781,9 @@
       "standard_l128as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 13.024,
+        "eastus2": 13.024,
+        "germanywestcentral": 16.931,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 18.624,
@@ -16829,9 +16829,9 @@
       "standard_l160ias_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 17.908,
+        "eastus2": 17.908,
+        "germanywestcentral": 23.28,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 25.608,
@@ -16889,9 +16889,9 @@
       "standard_l16as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 1.628,
+        "eastus2": 1.628,
+        "germanywestcentral": 2.116,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 2.328,
@@ -17009,9 +17009,9 @@
       "standard_l2as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 0.204,
+        "eastus2": 0.204,
+        "germanywestcentral": 0.265,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 0.291,
@@ -17081,9 +17081,9 @@
       "standard_l32as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 3.256,
+        "eastus2": 3.256,
+        "germanywestcentral": 4.233,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 4.656,
@@ -17177,9 +17177,9 @@
       "standard_l48as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 4.884,
+        "eastus2": 4.884,
+        "germanywestcentral": 6.349,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 6.984,
@@ -17261,9 +17261,9 @@
       "standard_l4as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 0.407,
+        "eastus2": 0.407,
+        "germanywestcentral": 0.529,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 0.582,
@@ -17333,9 +17333,9 @@
       "standard_l64as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 6.512,
+        "eastus2": 6.512,
+        "germanywestcentral": 8.466,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 9.312,
@@ -17405,9 +17405,9 @@
       "standard_l80as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 8.14,
+        "eastus2": 8.14,
+        "germanywestcentral": 10.582,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 11.64,
@@ -17513,9 +17513,9 @@
       "standard_l8as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 0.814,
+        "eastus2": 0.814,
+        "germanywestcentral": 1.058,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 1.164,
@@ -17597,9 +17597,9 @@
       "standard_l96as_v5": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": null,
-        "eastus2": null,
-        "germanywestcentral": null,
+        "eastus": 9.768,
+        "eastus2": 9.768,
+        "germanywestcentral": 12.698,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 13.968,
@@ -17717,14 +17717,14 @@
       "standard_m128bds_1_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 18.7576,
+        "eastus2": 18.7576,
+        "germanywestcentral": 22.352,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 18.7576
       },
       "standard_m128bds_2_v4": {
         "australiaeast": null,
@@ -17753,14 +17753,14 @@
       "standard_m128bds_3_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 51.217041,
+        "eastus2": 51.217041,
+        "germanywestcentral": 61.031438,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 51.217041
       },
       "standard_m128bds_v3": {
         "australiaeast": 14.033413,
@@ -17777,14 +17777,14 @@
       "standard_m128bs_1_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 16.736,
+        "eastus2": 16.736,
+        "germanywestcentral": 19.943,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 16.736
       },
       "standard_m128bs_2_v4": {
         "australiaeast": null,
@@ -17873,14 +17873,14 @@
       "standard_m128ls_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 15.851054,
-        "eastus2": 15.851054,
-        "germanywestcentral": 22.192055,
+        "eastus": 15.834764,
+        "eastus2": 15.834764,
+        "germanywestcentral": 22.169248,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": 15.851054
+        "westus2": 15.834764
       },
       "standard_m128m": {
         "australiaeast": 38.6976,
@@ -18065,14 +18065,14 @@
       "standard_m16bds_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 2.3447,
+        "eastus2": 2.3447,
+        "germanywestcentral": 2.794,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 2.3447
       },
       "standard_m16bs_v3": {
         "australiaeast": 1.677778,
@@ -18089,14 +18089,14 @@
       "standard_m16bs_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 2.092,
+        "eastus2": 2.092,
+        "germanywestcentral": 2.4929,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 2.092
       },
       "standard_m16ds_v4": {
         "australiaeast": null,
@@ -18233,14 +18233,14 @@
       "standard_m176bds_4_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 71.293534,
+        "eastus2": 71.293534,
+        "germanywestcentral": 84.955063,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 71.293534
       },
       "standard_m176bds_v3": {
         "australiaeast": 19.306429,
@@ -18523,7 +18523,7 @@
         "centralindia": null,
         "eastus": 25.022836,
         "eastus2": 25.022836,
-        "germanywestcentral": 35.032885,
+        "germanywestcentral": 35.032886,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
@@ -18701,14 +18701,14 @@
       "standard_m256bds_2_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 37.5152,
+        "eastus2": 37.5152,
+        "germanywestcentral": 44.704,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 37.5152
       },
       "standard_m256bds_4_v4": {
         "australiaeast": null,
@@ -18725,14 +18725,14 @@
       "standard_m256bs_2_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 33.472,
+        "eastus2": 33.472,
+        "germanywestcentral": 39.886,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 33.472
       },
       "standard_m256bs_4_v4": {
         "australiaeast": null,
@@ -18763,7 +18763,7 @@
         "centralindia": null,
         "eastus": 31.702109,
         "eastus2": 31.702109,
-        "germanywestcentral": 44.384111,
+        "germanywestcentral": 44.384112,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
@@ -18785,14 +18785,14 @@
       "standard_m304bds_4_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 71.293534,
+        "eastus2": 71.293534,
+        "germanywestcentral": 84.955063,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 71.293534
       },
       "standard_m304bs_3_v4": {
         "australiaeast": null,
@@ -18809,14 +18809,14 @@
       "standard_m304bs_4_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 63.6099,
+        "eastus2": 63.6099,
+        "germanywestcentral": 75.799,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 63.6099
       },
       "standard_m32-16ms": {
         "australiaeast": 8.9117,
@@ -18857,14 +18857,14 @@
       "standard_m32bds_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 4.6894,
+        "eastus2": 4.6894,
+        "germanywestcentral": 5.588,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 4.6894
       },
       "standard_m32bs_v3": {
         "australiaeast": 3.343571,
@@ -18881,14 +18881,14 @@
       "standard_m32bs_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 4.184,
+        "eastus2": 4.184,
+        "germanywestcentral": 4.9858,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 4.184
       },
       "standard_m32dms_v2": {
         "australiaeast": 8.912,
@@ -18941,14 +18941,14 @@
       "standard_m32ls_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 3.909818,
-        "eastus2": 3.909818,
-        "germanywestcentral": 5.473888,
+        "eastus": 4.170473,
+        "eastus2": 4.170473,
+        "germanywestcentral": 5.838814,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": 3.909818
+        "westus2": 4.170473
       },
       "standard_m32mds_v4": {
         "australiaeast": null,
@@ -19409,14 +19409,14 @@
       "standard_m48bds_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 7.0341,
+        "eastus2": 7.0341,
+        "germanywestcentral": 8.382,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 7.0341
       },
       "standard_m48bs_v3": {
         "australiaeast": 5.009365,
@@ -19433,14 +19433,14 @@
       "standard_m48bs_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 6.276,
+        "eastus2": 6.276,
+        "germanywestcentral": 7.4786,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 6.276
       },
       "standard_m48ds-12_1_v3": {
         "australiaeast": 7.934594,
@@ -19709,14 +19709,14 @@
       "standard_m64bds_1_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 26.377875,
+        "eastus2": 26.377875,
+        "germanywestcentral": 31.4325,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 26.377875
       },
       "standard_m64bds_v3": {
         "australiaeast": 7.022698,
@@ -19733,14 +19733,14 @@
       "standard_m64bds_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 9.3788,
+        "eastus2": 9.3788,
+        "germanywestcentral": 11.176,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 9.3788
       },
       "standard_m64bs_1_v4": {
         "australiaeast": null,
@@ -19769,14 +19769,14 @@
       "standard_m64bs_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 8.368,
+        "eastus2": 8.368,
+        "germanywestcentral": 9.9715,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 8.368
       },
       "standard_m64dms_v2": {
         "australiaeast": 14.993,
@@ -19841,14 +19841,14 @@
       "standard_m64ls_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 7.933672,
-        "eastus2": 7.933672,
-        "germanywestcentral": 11.107431,
+        "eastus": 8.340945,
+        "eastus2": 8.340945,
+        "germanywestcentral": 11.677629,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": 7.933672
+        "westus2": 8.340945
       },
       "standard_m64m": {
         "australiaeast": 14.989,
@@ -20123,7 +20123,7 @@
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 349.096847,
-        "southeastasia": null,
+        "southeastasia": 376.004239,
         "westus2": 311.688
       },
       "standard_m896ixds_32_v3": {
@@ -20135,7 +20135,7 @@
         "japaneast": null,
         "koreacentral": null,
         "northeurope": 459.656278,
-        "southeastasia": null,
+        "southeastasia": 495.085277,
         "westus2": 410.4
       },
       "standard_m8ms": {
@@ -20165,14 +20165,14 @@
       "standard_m96bds_1_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 14.0682,
+        "eastus2": 14.0682,
+        "germanywestcentral": 16.764,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 14.0682
       },
       "standard_m96bds_2_v3": {
         "australiaeast": 41.309286,
@@ -20189,14 +20189,14 @@
       "standard_m96bds_2_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 35.646767,
+        "eastus2": 35.646767,
+        "germanywestcentral": 42.477531,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 35.646767
       },
       "standard_m96bds_v3": {
         "australiaeast": 10.534048,
@@ -20213,14 +20213,14 @@
       "standard_m96bs_1_v4": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0,
-        "eastus2": null,
-        "germanywestcentral": 0,
+        "eastus": 12.552,
+        "eastus2": 12.552,
+        "germanywestcentral": 14.9573,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
         "southeastasia": null,
-        "westus2": null
+        "westus2": 12.552
       },
       "standard_m96bs_2_v4": {
         "australiaeast": null,
@@ -20359,7 +20359,7 @@
         "centralindia": null,
         "eastus": 12.511418,
         "eastus2": 12.511418,
-        "germanywestcentral": 17.516442,
+        "germanywestcentral": 17.516443,
         "japaneast": null,
         "koreacentral": null,
         "northeurope": null,
@@ -20470,7 +20470,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 9.129,
+        "northeurope": 9.123,
         "southeastasia": 8.932,
         "westus2": 6.38
       },
@@ -20482,7 +20482,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 7.87,
+        "northeurope": 7.15,
         "southeastasia": 7.7,
         "westus2": 5.5
       },
@@ -20517,8 +20517,8 @@
         "eastus2": 6.38,
         "germanywestcentral": 8.294,
         "japaneast": 9.257,
-        "koreacentral": 8.619,
-        "northeurope": 9.129,
+        "koreacentral": 8.613,
+        "northeurope": 9.123,
         "southeastasia": 8.932,
         "westus2": 6.38
       },
@@ -20529,32 +20529,32 @@
         "eastus2": 5.5,
         "germanywestcentral": 7.15,
         "japaneast": 7.98,
-        "koreacentral": 7.43,
-        "northeurope": 7.87,
+        "koreacentral": 7.425,
+        "northeurope": 7.15,
         "southeastasia": 7.7,
         "westus2": 5.5
       },
       "standard_nc144ds_xl_rtxpro6000bse_v6": {
         "australiaeast": 9.257,
-        "centralindia": null,
+        "centralindia": 8.932,
         "eastus": 6.38,
         "eastus2": 6.38,
         "germanywestcentral": 8.294,
         "japaneast": 9.257,
-        "koreacentral": 8.619,
-        "northeurope": 9.129,
+        "koreacentral": 8.613,
+        "northeurope": 9.123,
         "southeastasia": 8.932,
         "westus2": 6.38
       },
       "standard_nc144lds_xl_rtxpro6000bse_v6": {
         "australiaeast": 7.98,
-        "centralindia": null,
+        "centralindia": 7.7,
         "eastus": 5.5,
         "eastus2": 5.5,
         "germanywestcentral": 7.15,
         "japaneast": 7.98,
-        "koreacentral": 7.43,
-        "northeurope": 7.87,
+        "koreacentral": 7.425,
+        "northeurope": 7.15,
         "southeastasia": 7.7,
         "westus2": 5.5
       },
@@ -20578,7 +20578,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 1.617,
+        "northeurope": 1.469,
         "southeastasia": 1.582,
         "westus2": 1.13
       },
@@ -20608,13 +20608,13 @@
       },
       "standard_nc24lds_xl_rtxpro6000bse_v6": {
         "australiaeast": 1.64,
-        "centralindia": null,
+        "centralindia": 1.582,
         "eastus": 1.13,
         "eastus2": 1.13,
         "germanywestcentral": 1.469,
         "japaneast": 1.64,
-        "koreacentral": 1.527,
-        "northeurope": 1.617,
+        "koreacentral": 1.525,
+        "northeurope": 1.469,
         "southeastasia": 1.582,
         "westus2": 1.13
       },
@@ -20662,7 +20662,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 18.258,
+        "northeurope": 18.247,
         "southeastasia": 17.864,
         "westus2": 12.76
       },
@@ -20674,7 +20674,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 15.74,
+        "northeurope": 14.3,
         "southeastasia": 15.4,
         "westus2": 11
       },
@@ -20685,8 +20685,8 @@
         "eastus2": 12.76,
         "germanywestcentral": 16.588,
         "japaneast": 18.514,
-        "koreacentral": 17.238,
-        "northeurope": 18.258,
+        "koreacentral": 17.226,
+        "northeurope": 18.247,
         "southeastasia": 17.864,
         "westus2": 12.76
       },
@@ -20697,32 +20697,32 @@
         "eastus2": 11,
         "germanywestcentral": 14.3,
         "japaneast": 15.96,
-        "koreacentral": 14.86,
-        "northeurope": 15.74,
+        "koreacentral": 14.85,
+        "northeurope": 14.3,
         "southeastasia": 15.4,
         "westus2": 11
       },
       "standard_nc288ds_xl_rtxpro6000bse_v6": {
         "australiaeast": 15.96,
-        "centralindia": null,
+        "centralindia": 15.4,
         "eastus": 11,
         "eastus2": 11,
         "germanywestcentral": 14.3,
         "japaneast": 15.96,
-        "koreacentral": 14.86,
-        "northeurope": 15.74,
+        "koreacentral": 14.85,
+        "northeurope": 15.73,
         "southeastasia": 15.4,
         "westus2": 11
       },
       "standard_nc288lds_xl_rtxpro6000bse_v6": {
         "australiaeast": 15.96,
-        "centralindia": null,
+        "centralindia": 15.4,
         "eastus": 11,
         "eastus2": 11,
         "germanywestcentral": 14.3,
         "japaneast": 15.96,
-        "koreacentral": 14.86,
-        "northeurope": 15.74,
+        "koreacentral": 14.85,
+        "northeurope": 14.3,
         "southeastasia": 15.4,
         "westus2": 11
       },
@@ -20734,7 +20734,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 23.736,
+        "northeurope": 23.721,
         "southeastasia": 23.223,
         "westus2": 16.588
       },
@@ -20746,7 +20746,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 20.462,
+        "northeurope": 18.59,
         "southeastasia": 20.02,
         "westus2": 14.3
       },
@@ -20757,8 +20757,8 @@
         "eastus2": 16.588,
         "germanywestcentral": 21.564,
         "japaneast": 24.068,
-        "koreacentral": 22.409,
-        "northeurope": 23.736,
+        "koreacentral": 22.394,
+        "northeurope": 23.721,
         "southeastasia": 23.223,
         "westus2": 16.588
       },
@@ -20769,8 +20769,8 @@
         "eastus2": 14.3,
         "germanywestcentral": 18.59,
         "japaneast": 20.748,
-        "koreacentral": 19.318,
-        "northeurope": 20.462,
+        "koreacentral": 19.305,
+        "northeurope": 18.59,
         "southeastasia": 20.02,
         "westus2": 14.3
       },
@@ -20782,7 +20782,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 2.063,
+        "northeurope": 2.062,
         "southeastasia": 2.019,
         "westus2": 1.442
       },
@@ -20794,31 +20794,31 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 1.779,
+        "northeurope": 1.616,
         "southeastasia": 1.74,
         "westus2": 1.243
       },
       "standard_nc36ds_xl_rtxpro6000bse_v6": {
         "australiaeast": 2.092,
-        "centralindia": null,
+        "centralindia": 2.019,
         "eastus": 1.442,
         "eastus2": 1.442,
         "germanywestcentral": 1.874,
         "japaneast": 2.092,
-        "koreacentral": 1.948,
-        "northeurope": 2.063,
+        "koreacentral": 1.947,
+        "northeurope": 2.062,
         "southeastasia": 2.019,
         "westus2": 1.442
       },
       "standard_nc36lds_xl_rtxpro6000bse_v6": {
         "australiaeast": 1.803,
-        "centralindia": null,
+        "centralindia": 1.74,
         "eastus": 1.243,
         "eastus2": 1.243,
         "germanywestcentral": 1.616,
         "japaneast": 1.803,
-        "koreacentral": 1.679,
-        "northeurope": 1.779,
+        "koreacentral": 1.678,
+        "northeurope": 1.616,
         "southeastasia": 1.74,
         "westus2": 1.243
       },
@@ -20878,7 +20878,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 4.05,
+        "northeurope": 4.047,
         "southeastasia": 3.963,
         "westus2": 2.83
       },
@@ -20890,7 +20890,7 @@
         "germanywestcentral": null,
         "japaneast": null,
         "koreacentral": null,
-        "northeurope": 3.491,
+        "northeurope": 3.172,
         "southeastasia": 3.416,
         "westus2": 2.44
       },
@@ -20920,25 +20920,25 @@
       },
       "standard_nc72ds_xl_rtxpro6000bse_v6": {
         "australiaeast": 4.107,
-        "centralindia": null,
+        "centralindia": 3.963,
         "eastus": 2.83,
         "eastus2": 2.83,
         "germanywestcentral": 3.68,
         "japaneast": 4.107,
-        "koreacentral": 3.824,
-        "northeurope": 4.05,
+        "koreacentral": 3.821,
+        "northeurope": 4.047,
         "southeastasia": 3.963,
         "westus2": 2.83
       },
       "standard_nc72lds_xl_rtxpro6000bse_v6": {
         "australiaeast": 3.54,
-        "centralindia": null,
+        "centralindia": 3.416,
         "eastus": 2.44,
         "eastus2": 2.44,
         "germanywestcentral": 3.172,
         "japaneast": 3.54,
-        "koreacentral": 3.296,
-        "northeurope": 3.491,
+        "koreacentral": 3.294,
+        "northeurope": 3.172,
         "southeastasia": 3.416,
         "westus2": 2.44
       },
@@ -21580,7 +21580,7 @@
       }
     },
     "verified": true,
-    "checkedAt": "2026-09-25"
+    "checkedAt": "2026-12-07"
   },
   "azure.ml.vm.linux_low_priority": {
     "unit": "instance-hour",
@@ -33756,12 +33756,12 @@
       "standard_nm16ads_ma35d": {
         "australiaeast": null,
         "centralindia": null,
-        "eastus": 0.39,
+        "eastus": 0.02,
         "eastus2": null,
         "germanywestcentral": null,
-        "japaneast": 0.566,
+        "japaneast": 0.028,
         "koreacentral": null,
-        "northeurope": 0.468,
+        "northeurope": 0.024,
         "southeastasia": 0.507,
         "westus2": null
       },
@@ -34019,6 +34019,6 @@
       }
     },
     "verified": true,
-    "checkedAt": "2026-09-25"
+    "checkedAt": "2026-12-07"
   }
 }
