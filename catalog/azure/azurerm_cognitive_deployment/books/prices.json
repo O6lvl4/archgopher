@@ -194,9 +194,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 1.76,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -1869,9 +1869,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 1.375,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -1936,9 +1936,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 2.75,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2003,9 +2003,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 11,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2070,9 +2070,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 1.25,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2137,9 +2137,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 2.5,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2204,9 +2204,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 10,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2271,9 +2271,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 1.375,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2338,9 +2338,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 2.75,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   },
@@ -2405,9 +2405,9 @@
         "checkedAt": "2026-09-24"
       },
       "westus2": {
-        "value": null,
+        "value": 11,
         "verified": true,
-        "checkedAt": "2026-09-24"
+        "checkedAt": "2026-12-07"
       }
     }
   }
